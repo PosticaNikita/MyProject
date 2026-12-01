@@ -1,4 +1,4 @@
-# MyProject1 — работа с GitHub
+# MyProject — работа с GitHub
 
 Учебный репозиторий для практики работы с файлами, ветками, pull request и задачами GitHub.
 
@@ -29,4 +29,4 @@
 
 ## Автор и обратная связь
 
-Владелец репозитория — [PosticaNikita](https://github.com/PosticaNikita). Вопросы по материалам можно оставить в [Issues](https://github.com/PosticaNikita/MyProject1/issues).
+Владелец репозитория — [PosticaNikita](https://github.com/PosticaNikita). Вопросы по материалам можно оставить в [Issues](https://github.com/PosticaNikita/MyProject/issues).
